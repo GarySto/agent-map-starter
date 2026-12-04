@@ -70,3 +70,7 @@ Build me a single self-contained HTML page that draws my AI agents as an interac
 MIT. Use it, change it, ship it. A link back to [garystow.co.uk](https://garystow.co.uk/agents/map/) is appreciated, never required.
 
 Built by [Gary Stow](https://garystow.co.uk/). See also [Village Starter](https://github.com/GarySto/village-starter), which shows the same kind of team as a living village.
+
+## Support
+
+The agent map is free and always will be. If it helped you, you can support the work at **[ko-fi.com/garystow](https://ko-fi.com/garystow)**.
